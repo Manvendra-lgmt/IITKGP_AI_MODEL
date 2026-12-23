@@ -1,0 +1,65 @@
+pair,label,character,quote_found,without_novel,with_novel,with_answer
+1,consistent,Cotherstone,1,3.48606e-06,0.00843417,0.167901
+1,contradict,Cotherstone,1,0.000303283,0.0155715,0.102381
+2,consistent,Cotherstone,1,2.49578e-09,0.0479511,0.0015428
+2,contradict,Cotherstone,1,1.40597e-07,0.0809103,0.00667176
+3,consistent,Cotherstone,1,1.23694e-06,0.0182175,0.0115525
+3,contradict,Cotherstone,1,8.60654e-08,0.024468,0.15195
+4,consistent,Cotherstone,1,1.07283e-09,0.000179311,0.013172
+4,contradict,Cotherstone,0,1.42499e-08,0.00515849,0.000380865
+5,consistent,Cotherstone,1,1.34197e-09,0.00257326,0.00598142
+5,contradict,Cotherstone,1,1.18318e-08,0.0002621,0.0552782
+6,consistent,Mallalieu,1,1.37722e-05,0.0775897,0.414144
+6,contradict,Mallalieu,1,2.08223e-06,0.218837,0.713034
+7,consistent,Mallalieu,0,1.56917e-07,0.0138616,0.0155404
+7,contradict,Mallalieu,0,1.68925e-09,0.000128457,0.000122459
+8,consistent,Mallalieu,0,4.01602e-05,0.0854484,0.0732012
+8,contradict,Mallalieu,0,1.31742e-05,0.481935,0.421633
+9,consistent,Mallalieu,1,2.69014e-07,0.0367923,0.0213916
+9,contradict,Mallalieu,1,1.99145e-07,0.0168237,0.02432
+10,consistent,Kitely,1,6.65527e-08,0.00648122,4.52863e-05
+10,contradict,Kitely,0,1.90881e-07,0.0497787,0.999676
+11,consistent,Kitely,0,1.55928e-05,0.0605537,0.0012278
+11,contradict,Kitely,0,1.56489e-06,0.0121877,0.001477
+12,consistent,Kitely,1,2.61148e-09,0.0578449,0.0157314
+12,contradict,Kitely,1,2.99866e-08,0.0839262,0.0282903
+13,consistent,Kitely,1,4.15578e-07,0.0546012,0.0168844
+13,contradict,Kitely,0,2.80193e-07,0.16722,0.289533
+14,consistent,Kitely,1,7.00227e-09,0.0145514,0.00551995
+14,contradict,Kitely,1,1.8987e-06,0.0153696,0.296198
+15,consistent,Miss Pett,0,1.61708e-09,0.000120395,6.10777e-06
+15,contradict,Miss Pett,0,7.31861e-08,5.15332e-06,0.010649
+16,consistent,Miss Pett,0,1.27619e-08,0.0103308,5.84843e-06
+16,contradict,Miss Pett,0,7.29976e-09,0.0293008,0.0586322
+17,consistent,Miss Pett,1,0.0192268,0.0528039,0.140492
+17,contradict,Miss Pett,1,0.000356943,0.382551,0.153584
+18,consistent,Miss Pett,0,0.00229713,0.434913,0.233055
+18,contradict,Miss Pett,0,0.0766922,0.259776,0.34669
+19,consistent,Miss Pett,1,5.08996e-07,0.0338646,0.0132548
+19,contradict,Miss Pett,1,1.98771e-06,0.00581184,0.0297663
+20,consistent,Harborough,0,1.12273e-06,0.397391,0.154337
+20,contradict,Harborough,0,1.43487e-07,0.00466114,0.000953426
+21,consistent,Harborough,1,1.03281e-08,0.000320704,0.00128868
+21,contradict,Harborough,1,3.85902e-08,0.238803,0.985706
+22,consistent,Wraythwaite,1,1.33041e-08,0.00171438,8.48952e-05
+22,contradict,Wraythwaite,1,1.44389e-08,0.000217425,0.0223593
+23,consistent,Wraythwaite,1,3.38855e-09,0.0148631,0.0333258
+23,contradict,Wraythwaite,1,1.23578e-08,0.00213499,0.899897
+24,consistent,Wraythwaite,0,2.80395e-06,0.0150674,0.005471
+24,contradict,Wraythwaite,0,9.30802e-06,0.0567104,0.0252533
+25,consistent,Stoner,0,5.83502e-08,0.00328073,0.0191766
+25,contradict,Stoner,0,1.12127e-07,0.0540807,0.0687091
+26,consistent,Stoner,1,1.97975e-09,0.000246756,7.12226e-05
+26,contradict,Stoner,0,2.86593e-07,0.239065,0.981089
+27,consistent,Brereton,0,1.34639e-06,0.089468,0.00440037
+27,contradict,Brereton,0,3.50985e-05,0.0458558,0.505046
+28,consistent,Brereton,1,6.32798e-10,0.0245475,0.000574298
+28,contradict,Brereton,1,7.26199e-09,0.09422,0.000238185
+29,consistent,Windle Bent,0,8.68113e-08,0.214442,0.0236604
+29,contradict,Windle Bent,0,8.90651e-08,0.0101219,0.0215614
+30,consistent,Windle Bent,1,3.85671e-09,0.0679198,0.00194819
+30,contradict,Windle Bent,0,2.56474e-09,0.0170698,0.00267936
+31,consistent,Avice,1,5.80246e-08,0.00169901,0.0174295
+31,contradict,Avice,1,4.29809e-10,0.000337903,0.000310589
+32,consistent,Christopher Pett,1,0.000223185,0.0163707,0.278796
+32,contradict,Christopher Pett,0,0.00118571,0.130805,0.0927221

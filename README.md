@@ -51,9 +51,26 @@ What this does and does not show:
 
 - **There is real signal.** The LLM's score, before any training on labels, ranks contradictions above consistent rows more often than chance (p = 0.002).
 - **It is modest.** It catches about 66% of contradictions and wrongly flags about 32% of consistent backstories. Balanced accuracy matters most here, because always answering "consistent" already gives 63.7% accuracy.
-- **The passages did not improve accuracy.** The LLM did about as well without them, probably because it already knows these famous novels. The gap is within noise (difference in AUC: 95% CI −0.06 to +0.17). The passages do supply evidence a reader can check, and I would expect them to matter more for a novel the model has never seen. That is not tested.
+- **The passages did not improve accuracy.** The LLM did about as well without them, probably because it already knows these famous novels. The gap is within noise (difference in AUC: 95% CI −0.06 to +0.17). The passages do supply evidence a reader can check.
 - **80 rows is very few.** The intervals are about 20 points wide. The combined version was chosen after seeing both views' scores, which slightly favours it.
 - There is no official test score, because I do not have the labels for the 60 test rows. Predictions for them are in [`results/results.csv`](results/results.csv).
+
+### On a little-known novel, it fails
+
+I then tested the checker, unchanged, on *The Borough Treasurer* (1921), using 32 matched pairs of backstories that
+differ in one detail. The cases and analysis were committed before the run.
+
+| View | Contradicting half scored higher | AUC (95% CI) |
+|---|---|---|
+| LLM, no passages | 20 of 32 (p = 0.11) | 0.56 (0.49–0.65) |
+| LLM, retrieved passages | 18 of 32 (p = 0.3) | 0.55 (0.44–0.67) |
+| LLM, handed the right passage | 24 of 32 (p = 0.0035) | 0.70 (0.57–0.81) |
+
+The shipped checker scored 51.6% balanced accuracy, which is chance. The search found the deciding passage in only 56%
+of cases, and the LLM still misjudged a quarter of the pairs when handed that passage. So the 67% above should not be
+expected on other books. Details, cases and limits: [`benchmark/`](benchmark/README.md).
+
+### What was tried first
 
 The first attempt used a standard contradiction model instead of an LLM. It scored at chance because it calls unrelated passages "contradictions". It is kept in [`experiments/nli_baseline.py`](experiments/nli_baseline.py).
 
@@ -80,6 +97,7 @@ For another novel, add `data/novels/<title>.txt`. If a character has nicknames, 
 
 ## Limits
 
+- It is a research prototype. On the one unfamiliar novel tested, it did no better than chance.
 - The search can find the right scene and miss the decisive line (example 3).
 - The LLM's written reason is produced after the verdict and will defend a wrong one (examples 3 and 4).
 - Dates and ages are left to the LLM. There is no explicit timeline check.
