@@ -10,6 +10,11 @@ ALIASES = {
     "Tom Ayrton/Ben Joyce": ["ayrton", "ben joyce", "quartermaster"],
     "Noirtier": ["noirtier"],
     "Faria": ["faria", "abbé"],
+    # The Borough Treasurer (benchmark/)
+    "Windle Bent": ["bent"],
+    "Miss Pett": ["miss pett", "housekeeper"],
+    "Christopher Pett": ["christopher pett", "nephew"],
+    "Avice": ["avice", "miss harborough"],
 }
 CHAPTER = re.compile(r"^\s*chapter\s+([ivxlc]+|\d+)\.", re.I | re.M)
 SENTENCE = re.compile(r"(?<=[.!?])[”\"’)]*\s+(?=[“\"‘A-Z])")

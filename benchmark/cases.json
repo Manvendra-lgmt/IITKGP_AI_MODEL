@@ -1,0 +1,450 @@
+[
+ {
+  "pair": 1,
+  "label": "consistent",
+  "character": "Cotherstone",
+  "backstory": "He learned to sleep lightly during the two years he spent in prison after the building society trial.",
+  "quote": "sentenced to two years’ imprisonment"
+ },
+ {
+  "pair": 1,
+  "label": "contradict",
+  "character": "Cotherstone",
+  "backstory": "He learned to sleep lightly during the ten years he spent in prison after the building society trial.",
+  "quote": "sentenced to two years’ imprisonment"
+ },
+ {
+  "pair": 2,
+  "label": "consistent",
+  "character": "Cotherstone",
+  "backstory": "As a young man he was the building society’s secretary, and members admired his neat handwriting.",
+  "quote": "Mallalieu was treasurer, and you were secretary"
+ },
+ {
+  "pair": 2,
+  "label": "contradict",
+  "character": "Cotherstone",
+  "backstory": "As a young man he was the building society’s treasurer, and members admired his neat handwriting.",
+  "quote": "Mallalieu was treasurer, and you were secretary"
+ },
+ {
+  "pair": 3,
+  "label": "consistent",
+  "character": "Cotherstone",
+  "backstory": "He first heard of Highmarket from a newspaper advertisement picked up in a Liverpool hotel, and he remembered the moment all his life.",
+  "quote": "met with by sheer chance in a Liverpool hotel"
+ },
+ {
+  "pair": 3,
+  "label": "contradict",
+  "character": "Cotherstone",
+  "backstory": "He first heard of Highmarket from a cousin who already kept a shop there, and he remembered the moment all his life.",
+  "quote": "met with by sheer chance in a Liverpool hotel"
+ },
+ {
+  "pair": 4,
+  "label": "consistent",
+  "character": "Cotherstone",
+  "backstory": "He grew up in the far South of England, and as a boy he collected birds’ eggs.",
+  "quote": "their own district in the extreme South of England"
+ },
+ {
+  "pair": 4,
+  "label": "contradict",
+  "character": "Cotherstone",
+  "backstory": "He grew up in Highmarket itself, a quarryman’s son, and as a boy he collected birds’ eggs.",
+  "quote": "their own district in the extreme South of England"
+ },
+ {
+  "pair": 5,
+  "label": "consistent",
+  "character": "Cotherstone",
+  "backstory": "He sent his daughter away to an expensive school for two years, and wrote her a long letter or a birthday poem every year.",
+  "quote": "deprived of her company for two years while she went to an expensive school"
+ },
+ {
+  "pair": 5,
+  "label": "contradict",
+  "character": "Cotherstone",
+  "backstory": "He had his daughter taught at home for the whole of her girlhood, and wrote her a long letter or a birthday poem every year.",
+  "quote": "deprived of her company for two years while she went to an expensive school"
+ },
+ {
+  "pair": 6,
+  "label": "consistent",
+  "character": "Mallalieu",
+  "backstory": "He married a local woman in his early Highmarket years. The marriage was childless, and he gave his affection to a terrier.",
+  "quote": "Mallalieu had never been blessed with children"
+ },
+ {
+  "pair": 6,
+  "label": "contradict",
+  "character": "Mallalieu",
+  "backstory": "He married a local woman in his early Highmarket years. Their only son went into the army and wrote home every month.",
+  "quote": "Mallalieu had never been blessed with children"
+ },
+ {
+  "pair": 7,
+  "label": "consistent",
+  "character": "Mallalieu",
+  "backstory": "He was christened with the surname Mallows, which his mother stitched into his school cap.",
+  "quote": "under your proper names of Mallows and Chidforth"
+ },
+ {
+  "pair": 7,
+  "label": "contradict",
+  "character": "Mallalieu",
+  "backstory": "He was christened with the surname Mallalieu, which his mother stitched into his school cap.",
+  "quote": "under your proper names of Mallows and Chidforth"
+ },
+ {
+  "pair": 8,
+  "label": "consistent",
+  "character": "Mallalieu",
+  "backstory": "When he came out of prison the society’s money was waiting where he had hidden it, and he sat up all night thinking about it.",
+  "quote": "Most of the money had been skilfully and carefully put where the two conspirators could lay hands on it"
+ },
+ {
+  "pair": 8,
+  "label": "contradict",
+  "character": "Mallalieu",
+  "backstory": "When he came out of prison the society’s money was gone, lost at the races before his trial, and he sat up all night thinking about it.",
+  "quote": "Most of the money had been skilfully and carefully put where the two conspirators could lay hands on it"
+ },
+ {
+  "pair": 9,
+  "label": "consistent",
+  "character": "Mallalieu",
+  "backstory": "He joined the Town Council some time before Cotherstone did, and was nervous at his first meeting.",
+  "quote": "Mallalieu had gone into the Town Council first"
+ },
+ {
+  "pair": 9,
+  "label": "contradict",
+  "character": "Mallalieu",
+  "backstory": "He joined the Town Council some time after Cotherstone did, and was nervous at his first meeting.",
+  "quote": "Mallalieu had gone into the Town Council first"
+ },
+ {
+  "pair": 10,
+  "label": "consistent",
+  "character": "Kitely",
+  "backstory": "He spent about thirty-five years in the police, and kept his private notes in a shorthand of his own.",
+  "quote": "employed in the police line for thirty-five years"
+ },
+ {
+  "pair": 10,
+  "label": "contradict",
+  "character": "Kitely",
+  "backstory": "He spent his whole working life as a cathedral verger, and kept his private notes in a shorthand of his own.",
+  "quote": "employed in the police line for thirty-five years"
+ },
+ {
+  "pair": 11,
+  "label": "consistent",
+  "character": "Kitely",
+  "backstory": "He knew of the Wilchester fraud case because he was in court and saw the two men in the dock, and he never forgot it.",
+  "quote": "In the dock—at Wilchester Assizes"
+ },
+ {
+  "pair": 11,
+  "label": "contradict",
+  "character": "Kitely",
+  "backstory": "He knew of the Wilchester fraud case because he read about it in a newspaper, though he never saw the two men, and he never forgot it.",
+  "quote": "In the dock—at Wilchester Assizes"
+ },
+ {
+  "pair": 12,
+  "label": "consistent",
+  "character": "Kitely",
+  "backstory": "Before he moved north he lived for years in Camberwell, where he grew tomatoes in the yard.",
+  "quote": "83, Acacia Grove, Camberwell"
+ },
+ {
+  "pair": 12,
+  "label": "contradict",
+  "character": "Kitely",
+  "backstory": "Before he moved north he lived for years in Liverpool, where he grew tomatoes in the yard.",
+  "quote": "83, Acacia Grove, Camberwell"
+ },
+ {
+  "pair": 13,
+  "label": "consistent",
+  "character": "Kitely",
+  "backstory": "Every Christmas he dined alone with a book, for he had no living relations.",
+  "quote": "He always said he had none"
+ },
+ {
+  "pair": 13,
+  "label": "contradict",
+  "character": "Kitely",
+  "backstory": "Every Christmas he dined with his married sister and her sons in Brixton.",
+  "quote": "He always said he had none"
+ },
+ {
+  "pair": 14,
+  "label": "consistent",
+  "character": "Kitely",
+  "backstory": "Very old handwriting was easy for him, even in charters centuries old, and he once spent a wet week in a parish chest.",
+  "quote": "read some of our borough charters of six hundred years ago as if they were newspaper articles"
+ },
+ {
+  "pair": 14,
+  "label": "contradict",
+  "character": "Kitely",
+  "backstory": "Very old handwriting defeated him, and he could not read a charter at all, and he once spent a wet week in a parish chest.",
+  "quote": "read some of our borough charters of six hundred years ago as if they were newspaper articles"
+ },
+ {
+  "pair": 15,
+  "label": "consistent",
+  "character": "Miss Pett",
+  "backstory": "She was raised on a farm in Sussex, where she learned to snare rabbits.",
+  "quote": "a respectable farmer in Sussex"
+ },
+ {
+  "pair": 15,
+  "label": "contradict",
+  "character": "Miss Pett",
+  "backstory": "She was raised on a farm in Northumberland, where she learned to snare rabbits.",
+  "quote": "a respectable farmer in Sussex"
+ },
+ {
+  "pair": 16,
+  "label": "consistent",
+  "character": "Miss Pett",
+  "backstory": "She spent ten years in India as a nurse in an officer’s family, and came home with a taste for strong spices.",
+  "quote": "She had spent ten years in India"
+ },
+ {
+  "pair": 16,
+  "label": "contradict",
+  "character": "Miss Pett",
+  "backstory": "She spent ten years in Canada as a cook in a railway hotel, and came home with a taste for strong spices.",
+  "quote": "She had spent ten years in India"
+ },
+ {
+  "pair": 17,
+  "label": "consistent",
+  "character": "Miss Pett",
+  "backstory": "When Major Stilman died he left his savings to her, and she stopped the clock in his room.",
+  "quote": "He left that two thousand, and the furniture of his house, to Miss Pett"
+ },
+ {
+  "pair": 17,
+  "label": "contradict",
+  "character": "Miss Pett",
+  "backstory": "When Major Stilman died he left his savings to his old regiment, and she stopped the clock in his room.",
+  "quote": "He left that two thousand, and the furniture of his house, to Miss Pett"
+ },
+ {
+  "pair": 18,
+  "label": "consistent",
+  "character": "Miss Pett",
+  "backstory": "Tried for the killing of a fellow-servant, she was acquitted, and ever after she disliked courtrooms.",
+  "quote": "she was found not guilty"
+ },
+ {
+  "pair": 18,
+  "label": "contradict",
+  "character": "Miss Pett",
+  "backstory": "Tried for the killing of a fellow-servant, she was convicted and imprisoned, and ever after she disliked courtrooms.",
+  "quote": "she was found not guilty"
+ },
+ {
+  "pair": 19,
+  "label": "consistent",
+  "character": "Miss Pett",
+  "backstory": "She worked in two London hotels before she kept house for Major Stilman, and could fold a napkin eleven ways.",
+  "quote": "before that I was storekeeper at one London hotel"
+ },
+ {
+  "pair": 19,
+  "label": "contradict",
+  "character": "Miss Pett",
+  "backstory": "She worked in two London hotels after she kept house for Major Stilman, and could fold a napkin eleven ways.",
+  "quote": "before that I was storekeeper at one London hotel"
+ },
+ {
+  "pair": 20,
+  "label": "consistent",
+  "character": "Harborough",
+  "backstory": "The boy who was brought up beside him was taken away to Australia at seven, and Harborough kept a wooden top of his.",
+  "quote": "it was taken to its father in Australia"
+ },
+ {
+  "pair": 20,
+  "label": "contradict",
+  "character": "Harborough",
+  "backstory": "The boy who was brought up beside him lived in the district all his life, and Harborough kept a wooden top of his.",
+  "quote": "it was taken to its father in Australia"
+ },
+ {
+  "pair": 21,
+  "label": "consistent",
+  "character": "Harborough",
+  "backstory": "Neighbours remarked that he always had money in his pocket, and he let them wonder why.",
+  "quote": "Harborough was never short of money"
+ },
+ {
+  "pair": 21,
+  "label": "contradict",
+  "character": "Harborough",
+  "backstory": "Neighbours remarked that he was always short of money, and he let them wonder why.",
+  "quote": "Harborough was never short of money"
+ },
+ {
+  "pair": 22,
+  "label": "consistent",
+  "character": "Wraythwaite",
+  "backstory": "As a boy he learned to ride on his father’s land in Australia, and once broke a wrist there.",
+  "quote": "made a big fortune in Australia, sheep-farming"
+ },
+ {
+  "pair": 22,
+  "label": "contradict",
+  "character": "Wraythwaite",
+  "backstory": "As a boy he learned to ride on his father’s land in Canada, and once broke a wrist there.",
+  "quote": "made a big fortune in Australia, sheep-farming"
+ },
+ {
+  "pair": 23,
+  "label": "consistent",
+  "character": "Wraythwaite",
+  "backstory": "His mother died when he was born, and he treasured a small portrait of her.",
+  "quote": "sad to say, his mother died"
+ },
+ {
+  "pair": 23,
+  "label": "contradict",
+  "character": "Wraythwaite",
+  "backstory": "His mother lived to see him grown up, and he treasured a small portrait of her.",
+  "quote": "sad to say, his mother died"
+ },
+ {
+  "pair": 24,
+  "label": "consistent",
+  "character": "Wraythwaite",
+  "backstory": "The old Squire of Wraye was his uncle, a man he had heard described as stubborn.",
+  "quote": "the death of the old Squire, his uncle"
+ },
+ {
+  "pair": 24,
+  "label": "contradict",
+  "character": "Wraythwaite",
+  "backstory": "The old Squire of Wraye was his grandfather, a man he had heard described as stubborn.",
+  "quote": "the death of the old Squire, his uncle"
+ },
+ {
+  "pair": 25,
+  "label": "consistent",
+  "character": "Stoner",
+  "backstory": "He came originally from Darlington, where as a boy he ran errands for a printer.",
+  "quote": "Stoner hailed from Darlington"
+ },
+ {
+  "pair": 25,
+  "label": "contradict",
+  "character": "Stoner",
+  "backstory": "He came originally from Norcaster, where as a boy he ran errands for a printer.",
+  "quote": "Stoner hailed from Darlington"
+ },
+ {
+  "pair": 26,
+  "label": "consistent",
+  "character": "Stoner",
+  "backstory": "In Highmarket he spent his quiet evenings studying French in his lodgings, with the lamp turned low.",
+  "quote": "improving his knowledge of French"
+ },
+ {
+  "pair": 26,
+  "label": "contradict",
+  "character": "Stoner",
+  "backstory": "In Highmarket he spent his quiet evenings nursing his mother in the house they shared, with the lamp turned low.",
+  "quote": "improving his knowledge of French"
+ },
+ {
+  "pair": 27,
+  "label": "consistent",
+  "character": "Brereton",
+  "backstory": "He first met Bent when they were schoolboys, and the two argued about cricket within the hour.",
+  "quote": "an old schoolfriend, a young barrister from London"
+ },
+ {
+  "pair": 27,
+  "label": "contradict",
+  "character": "Brereton",
+  "backstory": "He first met Bent as a grown man, on a railway journey north, and the two argued about cricket within the hour.",
+  "quote": "an old schoolfriend, a young barrister from London"
+ },
+ {
+  "pair": 28,
+  "label": "consistent",
+  "character": "Brereton",
+  "backstory": "His early work at the Bar was mostly in criminal cases, and he kept a scrapbook of it.",
+  "quote": "What practice I’ve had has been in that line"
+ },
+ {
+  "pair": 28,
+  "label": "contradict",
+  "character": "Brereton",
+  "backstory": "His early work at the Bar was entirely in property law, with no criminal cases, and he kept a scrapbook of it.",
+  "quote": "What practice I’ve had has been in that line"
+ },
+ {
+  "pair": 29,
+  "label": "consistent",
+  "character": "Windle Bent",
+  "backstory": "His family had lived in Highmarket since Tudor times, and as a boy he looked for the name on gravestones.",
+  "quote": "There were Bents in Highmarket in Henry the Seventh’s time"
+ },
+ {
+  "pair": 29,
+  "label": "contradict",
+  "character": "Windle Bent",
+  "backstory": "His family had lived in Highmarket only since his father’s day, and as a boy he looked for the name on gravestones.",
+  "quote": "There were Bents in Highmarket in Henry the Seventh’s time"
+ },
+ {
+  "pair": 30,
+  "label": "consistent",
+  "character": "Windle Bent",
+  "backstory": "He inherited and then enlarged the business he ran, and as a young man he kept a sample of its first product on his desk.",
+  "quote": "had succeeded to and greatly developed a fine business"
+ },
+ {
+  "pair": 30,
+  "label": "contradict",
+  "character": "Windle Bent",
+  "backstory": "He founded from nothing the business he ran, and as a young man he kept a sample of its first product on his desk.",
+  "quote": "had succeeded to and greatly developed a fine business"
+ },
+ {
+  "pair": 31,
+  "label": "consistent",
+  "character": "Avice",
+  "backstory": "She earned her living as governess to the Northrop children, and saved a little each month in a tin box.",
+  "quote": "She’s governess to Northrop’s two younger children"
+ },
+ {
+  "pair": 31,
+  "label": "contradict",
+  "character": "Avice",
+  "backstory": "She earned her living as an assistant in a draper’s shop, and saved a little each month in a tin box.",
+  "quote": "She’s governess to Northrop’s two younger children"
+ },
+ {
+  "pair": 32,
+  "label": "consistent",
+  "character": "Christopher Pett",
+  "backstory": "When Kitely wanted a will, he drew it up himself, being a solicitor, and he told the story at dinner.",
+  "quote": "He’s a solicitor, and he made it"
+ },
+ {
+  "pair": 32,
+  "label": "contradict",
+  "character": "Christopher Pett",
+  "backstory": "When Kitely wanted a will, he sent him to a rival firm to have it drawn up, and he told the story at dinner.",
+  "quote": "He’s a solicitor, and he made it"
+ }
+]
