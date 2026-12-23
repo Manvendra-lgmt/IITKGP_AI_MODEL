@@ -1,0 +1,10 @@
+data/*
+!data/README.md
+models
+cache/
+__pycache__/
+.pytest_cache/
+.venv/
+venv/
+.env
+*.pyc

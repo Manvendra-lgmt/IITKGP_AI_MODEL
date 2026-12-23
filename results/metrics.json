@@ -1,0 +1,110 @@
+{
+  "rows": 80,
+  "contradict_rows": 29,
+  "models": {
+    "Always \"consistent\"": {
+      "accuracy": 0.6374999999999998,
+      "accuracy_95ci": [
+        0.5374999999999999,
+        0.7375000000000002
+      ],
+      "balanced_accuracy": 0.5,
+      "balanced_95ci": [
+        0.5,
+        0.5
+      ],
+      "macro_f1": 0.3893129770992366,
+      "auc": 0.5
+    },
+    "Backstory wording only, no LLM, no novel": {
+      "accuracy": 0.5093749999999999,
+      "accuracy_95ci": [
+        0.4218125,
+        0.597265625
+      ],
+      "balanced_accuracy": 0.4545469912102772,
+      "balanced_95ci": [
+        0.3765066153977444,
+        0.5386939865689865
+      ],
+      "macro_f1": 0.450560259259501,
+      "auc": 0.4348546315077756
+    },
+    "Retrieval + contradiction model (first attempt)": {
+      "accuracy": 0.5118750000000001,
+      "accuracy_95ci": [
+        0.41835937500000003,
+        0.5950000000000001
+      ],
+      "balanced_accuracy": 0.5089418526031104,
+      "balanced_95ci": [
+        0.4123356194796467,
+        0.6081418985109718
+      ],
+      "macro_f1": 0.5001444521263705,
+      "auc": 0.5089587559161595
+    },
+    "LLM, retrieved passages only": {
+      "accuracy": 0.6287499999999999,
+      "accuracy_95ci": [
+        0.5280625000000001,
+        0.7333437499999998
+      ],
+      "balanced_accuracy": 0.6430020283975659,
+      "balanced_95ci": [
+        0.5397258553714265,
+        0.7527160599816848
+      ],
+      "macro_f1": 0.6228250431202615,
+      "auc": 0.6274171737660581
+    },
+    "LLM, no passages only": {
+      "accuracy": 0.68875,
+      "accuracy_95ci": [
+        0.5961875,
+        0.7959843750000001
+      ],
+      "balanced_accuracy": 0.6841108857336039,
+      "balanced_95ci": [
+        0.5843640491452992,
+        0.8023428596866097
+      ],
+      "macro_f1": 0.6750628853926575,
+      "auc": 0.6754056795131846
+    },
+    "**LLM, both views (this project)**": {
+      "accuracy": 0.6731250000000001,
+      "accuracy_95ci": [
+        0.5771093749999999,
+        0.7831562499999999
+      ],
+      "balanced_accuracy": 0.6699966193373902,
+      "balanced_95ci": [
+        0.5666900943396227,
+        0.7826436706885791
+      ],
+      "macro_f1": 0.6600665211415564,
+      "auc": 0.6745098039215686
+    },
+    "Same, tested on characters unseen in calibration": {
+      "accuracy": 0.6875,
+      "accuracy_95ci": [
+        0.5875,
+        0.8
+      ],
+      "balanced_accuracy": 0.6879648411088574,
+      "balanced_95ci": [
+        0.5851029826991158,
+        0.801438492063492
+      ],
+      "macro_f1": 0.6761133603238867,
+      "auc": 0.6795131845841784
+    }
+  },
+  "zero_shot_auc": 0.6991210277214335,
+  "zero_shot_auc_95ci": [
+    0.5755440476190475,
+    0.8226957754555878
+  ],
+  "zero_shot_p": 0.0015996800639872025
+}
