@@ -53,7 +53,7 @@ class Judge:
         self.llm.eval(ids)
         logits = llama_cpp.llama_get_logits_ith(self.llm.ctx, -1)
         yes, no = (logits[self.llm.tokenize(w, add_bos=False)[0]] for w in (b"Yes", b"No"))
-        return round(float(1 / (1 + np.exp(no - yes))), 5)
+        return float(f"{1 / (1 + np.exp(np.float64(no) - yes)):.6g}")  # six figures: tiny odds still rank
 
     def probability(self, *case):
         """P(the backstory contradicts the novel), read from the model's Yes/No odds."""
