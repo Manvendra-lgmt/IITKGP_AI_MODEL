@@ -72,9 +72,9 @@ Raw P(contradicts): 0.007 with, 0.000 without. Calibrated: **0.359** (0.5 or mor
 
 > The backstory is consistent with the novel. Passage [2] shows Thalcave's familiarity with Patagonian plains and his view of the Indians, aligning with his upbringing there. Passage [4] confirms his skill in tracking and riding, matching his boyhood training. Passage [8] supports his deep connection to the Pampas, reflecting his heritage and loyalty to the land.
 
-## 3. A new backstory, not from the dataset
+## 3. A new backstory the model misses
 
-Written for this demo, so there is no official label. In the novel Paganel boards the *Duncan* by mistake, believing it is the *Scotia* bound for Calcutta.
+Written for this demo, not from the dataset. The right answer is **contradicts**: in the novel Paganel boards the *Duncan* by mistake, believing it is the *Scotia* bound for Calcutta. The search found the scene but not the lines that say so, and the model then explained away the clash.
 
 **Novel:** In Search of the Castaways  
 **Character:** Jacques Paganel
@@ -106,9 +106,9 @@ Raw P(contradicts): 0.012 with, 0.000 without. Calibrated: **0.432** (0.5 or mor
 
 > The backstory is consistent with the novel. Passage [1] shows Paganel on board the Duncan, and [2] and [3] reveal his interest in the voyage's destination, including Patagonia. Passage [6] and [7] confirm his involvement in planning the journey and his knowledge of the route, supporting the idea he had studied Glenarvan’s plans beforehand.
 
-## 4. A case the model gets wrong
+## 4. A labelled case the model gets wrong
 
-Labelled **contradict** by the organisers. Shown so the examples are not all successes.
+Labelled **contradict** by the organisers.
 
 **Novel:** In Search of the Castaways  
 **Character:** Kai-Koumou

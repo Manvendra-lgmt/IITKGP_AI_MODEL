@@ -59,7 +59,7 @@ The first attempt used a standard contradiction model instead of an LLM. It scor
 
 ## Run it yourself
 
-Needs Python 3.13 (the version tested), 6 GB of disk and about 8 GB of free memory. Installing `llama-cpp-python` compiles C++ code, so a compiler is needed.
+Needs Python 3.13 (the version tested), 6 GB of disk and a machine with 16 GB of memory (it uses about 10). Installing `llama-cpp-python` compiles C++ code, so a compiler is needed.
 
 ```bash
 pip install -r requirements.txt
@@ -67,7 +67,7 @@ python -m pytest                 # 3 seconds, no downloads
 python -m backstory.download     # models: 5.1 GB
 ```
 
-Put the novels in place as described in [`data/README.md`](data/README.md), then check any backstory (about a minute, plus two minutes the first time a novel is used):
+Put the novels in place as described in [`data/README.md`](data/README.md), then check any backstory (one to two minutes; about five the first time a long novel is used):
 
 ```bash
 python -m backstory check --book "The Count of Monte Cristo" --character Faria \
