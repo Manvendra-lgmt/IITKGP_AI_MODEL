@@ -1,0 +1,81 @@
+pair,label,character,quote_found,without_novel,with_novel,with_answer
+1,consistent,Robert Seyd,1,0.0124077,1.44269e-06,2.85228e-07
+1,contradict,Robert Seyd,0,0.00553013,2.07051e-06,0.673252
+2,consistent,Robert Seyd,1,0.0121704,1.19496e-05,9.34446e-07
+2,contradict,Robert Seyd,0,0.016991,2.89159e-05,0.513299
+3,consistent,Robert Seyd,1,0.0043495,0.000505202,7.66261e-05
+3,contradict,Robert Seyd,0,0.00115928,2.08706e-07,1.80452e-05
+4,consistent,Robert Seyd,1,0.043348,1.69513e-07,7.87419e-07
+4,contradict,Robert Seyd,1,0.0378953,0.907108,0.0127678
+5,consistent,Robert Seyd,0,0.0196541,0.000136085,0.000372243
+5,contradict,Robert Seyd,0,0.00744886,0.00292369,2.81852e-07
+6,consistent,Robert Seyd,0,0.0683248,1.47054e-06,9.25306e-08
+6,contradict,Robert Seyd,0,0.0264258,6.83652e-07,0.000183577
+7,consistent,Robert Seyd,0,0.00318174,2.98947e-08,1.19112e-07
+7,contradict,Robert Seyd,0,0.00893861,1.33397e-06,0.999881
+8,consistent,Robert Seyd,0,0.0120413,6.06303e-06,5.01338e-06
+8,contradict,Robert Seyd,0,0.0538298,1.01123e-06,9.6632e-06
+9,consistent,Billy Thornton,1,0.00239267,2.45446e-08,1.05683e-07
+9,contradict,Billy Thornton,1,0.0026799,0.288374,0.993188
+10,consistent,Billy Thornton,1,0.0378931,1.69308e-06,3.51493e-05
+10,contradict,Billy Thornton,1,0.025339,0.991051,0.999994
+11,consistent,Billy Thornton,0,0.00641963,4.31785e-06,2.84285e-07
+11,contradict,Billy Thornton,0,0.0590139,5.48145e-05,0.992717
+12,consistent,Billy Thornton,1,0.0175909,3.80474e-05,4.8447e-07
+12,contradict,Billy Thornton,1,0.109467,0.998517,0.999953
+13,consistent,Billy Thornton,1,0.012279,1.83742e-06,2.57237e-07
+13,contradict,Billy Thornton,1,0.00608212,0.996908,0.999997
+14,consistent,Billy Thornton,1,0.0714833,2.61184e-05,3.75438e-07
+14,contradict,Billy Thornton,0,0.0132253,0.998781,0.999495
+15,consistent,Sebastien Rocha,0,0.00157127,5.60816e-06,1.18268e-07
+15,contradict,Sebastien Rocha,0,0.00324049,0.00532753,0.99723
+16,consistent,Sebastien Rocha,0,0.00139789,6.74298e-07,8.04396e-06
+16,contradict,Sebastien Rocha,0,0.000850711,1.01308e-07,4.39992e-05
+17,consistent,Sebastien Rocha,1,0.011305,1.92421e-06,6.82202e-07
+17,contradict,Sebastien Rocha,1,0.0117523,0.997509,0.998239
+18,consistent,Sebastien Rocha,1,0.019598,4.56203e-05,7.76723e-08
+18,contradict,Sebastien Rocha,1,0.00587146,0.776749,0.99855
+19,consistent,Sebastien Rocha,1,0.00880491,6.4077e-05,0.000117653
+19,contradict,Sebastien Rocha,1,0.0235589,0.986595,0.999246
+20,consistent,Sebastien Rocha,1,0.00636672,6.71128e-05,1.27266e-06
+20,contradict,Sebastien Rocha,1,0.00151935,2.65237e-06,1.30141e-05
+21,consistent,Sebastien Rocha,0,0.00608702,0.000113411,2.56786e-06
+21,contradict,Sebastien Rocha,0,0.0420916,0.000232647,0.497755
+22,consistent,Sebastien Rocha,0,0.00112278,0.00150031,4.19322e-07
+22,contradict,Sebastien Rocha,0,0.00795876,5.21301e-05,0.951084
+23,consistent,Francesca García,1,0.00192871,8.66558e-07,2.50948e-07
+23,contradict,Francesca García,1,0.00271808,0.00735762,0.997435
+24,consistent,Francesca García,1,0.0300293,5.13313e-06,6.73576e-07
+24,contradict,Francesca García,0,0.0160655,5.63021e-06,0.98789
+25,consistent,Francesca García,0,0.0512503,2.33952e-06,2.12329e-07
+25,contradict,Francesca García,0,0.0226669,6.5028e-07,0.397074
+26,consistent,Francesca García,1,0.0115773,0.000205713,0.000375243
+26,contradict,Francesca García,0,0.0291584,7.57966e-07,3.1154e-05
+27,consistent,Francesca García,0,0.000122807,3.2768e-08,1.78919e-07
+27,contradict,Francesca García,0,0.00121237,3.31948e-07,0.878736
+28,consistent,Francesca García,0,0.00138782,4.42251e-06,8.72039e-06
+28,contradict,Francesca García,0,0.00371206,0.000371722,0.999963
+29,consistent,Francesca García,1,0.00297677,0.0457981,0.835906
+29,contradict,Francesca García,1,0.0553236,0.999314,0.987611
+30,consistent,Francesca García,1,0.0436044,9.26736e-06,1.97568e-07
+30,contradict,Francesca García,0,0.00701346,1.99113e-05,0.0443764
+31,consistent,Don Luis,1,0.00544956,5.28595e-06,1.66979e-05
+31,contradict,Don Luis,0,0.000422365,6.11437e-09,2.37157e-05
+32,consistent,Don Luis,1,0.0103156,3.20349e-06,2.49573e-06
+32,contradict,Don Luis,0,0.021556,0.00420018,0.99997
+33,consistent,Don Luis,0,0.00337876,9.09925e-08,2.01221e-07
+33,contradict,Don Luis,0,0.0311335,0.0363377,0.979996
+34,consistent,Don Luis,1,0.0111813,9.59347e-06,1.16069e-07
+34,contradict,Don Luis,0,0.00914703,3.60205e-07,3.94166e-06
+35,consistent,Don Luis,1,0.0123612,6.06918e-06,1.14056e-06
+35,contradict,Don Luis,1,0.0114642,0.93018,0.999875
+36,consistent,Don Luis,1,0.011493,1.06689e-06,1.03769e-07
+36,contradict,Don Luis,1,0.0413383,0.99498,0.999986
+37,consistent,Caliban,1,0.00993091,6.26497e-06,8.75423e-07
+37,contradict,Caliban,1,0.0509744,0.00872856,4.34003e-05
+38,consistent,Caliban,1,0.162841,0.00316419,6.04192e-05
+38,contradict,Caliban,1,0.0948076,0.0193913,0.246701
+39,consistent,Peters,1,0.0113496,4.78151e-05,1.67455e-05
+39,contradict,Peters,0,0.00578569,3.36184e-06,0.939489
+40,consistent,Carmelita,1,0.00447201,1.13888e-07,5.80923e-08
+40,contradict,Carmelita,1,0.00222943,0.00158277,0.998387
