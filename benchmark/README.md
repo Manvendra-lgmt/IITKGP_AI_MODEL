@@ -26,3 +26,25 @@ check them, but nobody independent has.
 - **Main result:** balanced accuracy of the shipped checker, where 50% is chance.
 - **Also reported:** AUC and pairs ranked correctly with no passages, with retrieved passages, and with the right passage handed over; how often the search found that passage; and the old checker on the same cases.
 - **One run.** Whatever comes out is published.
+
+## What came out
+
+| | Old checker | New checker |
+|---|---|---|
+| Balanced accuracy | 51.2% (50%–54%) | **70.0%** (61%–79%) |
+| AUC with retrieved passages | 0.59 (0.50–0.69) | 0.69 (0.57–0.80) |
+| Pairs ranked correctly | 30 of 40 | 29 of 40 |
+| Deciding passage found | 36% | 54% |
+
+Full tables: [`barranca/results.md`](barranca/results.md), and the old checker's first test in [`borough_treasurer/results.md`](borough_treasurer/results.md).
+
+*The Mystery of the Barranca* is now used up as a test. If any setting is changed because of these results, a fresh novel is needed.
+
+## Reproduce
+
+```bash
+python -m experiments.unseen_novel report barranca   # tables from the saved scores, seconds
+python -m experiments.unseen_novel run barranca      # LLM scores again, about 75 minutes on 4 CPUs
+```
+
+The old checker's scores come from commit `98b4d18` with the new novel's character nicknames added to `ALIASES`.

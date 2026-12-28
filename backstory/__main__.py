@@ -36,7 +36,7 @@ def calibrated_checker():
 
 
 def score(_):
-    """Ask the LLM about every training row, with and without the novel (about 70 minutes on 4 CPUs)."""
+    """Ask the LLM about every training row, with and without the novel (about an hour on 4 CPUs)."""
     checker, out = Checker(judge=Judge(cache="cache/llm.json")), []
     for r in pd.read_csv(TRAIN).itertuples():
         case = (r.book_name, r.char, r.content)

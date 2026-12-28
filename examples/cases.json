@@ -14,15 +14,15 @@
     "backstory": "Thalcave’s people faded as colonists advanced; his father, last of the tribal guides, knew the pampas geography and animal ways, while his mother died giving birth. Boyhood was spent roaming the plains with his father, learning to track, tame horses and steer by the stars."
   },
   {
-    "title": "3. A new backstory the model misses",
-    "note": "Written for this demo, not from the dataset. The right answer is **contradicts**: in the novel Paganel boards the *Duncan* by mistake, believing it is the *Scotia* bound for Calcutta. The search found the scene but not the lines that say so, and the model then explained away the clash.",
+    "title": "3. Right answer, but only just, and for poor reasons",
+    "note": "Written for this demo, not from the dataset. The right answer is **contradicts**: in the novel Paganel boards the *Duncan* by mistake, believing it is the *Scotia* bound for Calcutta. The search found the scene but not the lines that say so. The score lands almost exactly on the cut-off, and the stated reason does not mention the mix-up.",
     "book": "In Search of the Castaways",
     "character": "Jacques Paganel",
     "backstory": "Paganel had planned for months to sail to Patagonia, and he boarded the Duncan on purpose after studying Lord Glenarvan’s route."
   },
   {
     "title": "4. A labelled case the model gets wrong",
-    "note": "Labelled **contradict** by the organisers.",
+    "note": "Labelled **contradict** by the organisers. The passages found say nothing about his youth, and the checker treats silence as consistent.",
     "book": "In Search of the Castaways",
     "character": "Kai-Koumou",
     "backstory": "At eighteen, on the run in Tasmania, he met the escaped convict Ayrton hiding in the bush; the two fugitives pooled their languages and survival skills, raided together for ransom and forged a brotherhood laced with mutual wariness."
