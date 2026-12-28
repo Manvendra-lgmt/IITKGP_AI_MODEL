@@ -5,6 +5,7 @@ from pathlib import Path
 import numpy as np
 
 MODELS = Path(os.environ.get("BACKSTORY_MODELS", "models"))
+LLM_FILE = "gemma4-12b-q4_k_m.gguf"
 
 
 class Embedder:

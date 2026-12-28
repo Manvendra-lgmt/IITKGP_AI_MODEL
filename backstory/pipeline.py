@@ -14,9 +14,8 @@ from .retrieval import Retriever
 class Result:
     claims: list
     evidence: list        # passages shown to the LLM, in story order
-    with_novel: float     # the LLM's P(contradicts) after reading the passages
-    without_novel: float  # and from the backstory alone
-    probability: float    # after calibration on the labelled rows
+    raw: float            # the LLM's P(contradicts) after reading them
+    probability: float    # after calibration on labelled cases
 
     @property
     def contradicts(self):
@@ -56,12 +55,12 @@ class Checker:
 
     def calibrate(self, llm_scores, contradicts):
         """The LLM ranks cases better than it sets a cut-off, so learn the cut-off from labels."""
-        self.calibration = classifier().fit(log_odds(llm_scores), contradicts)
+        self.calibration = classifier().fit(log_odds(llm_scores).reshape(-1, 1), contradicts)
 
     def check(self, book, character, backstory):
-        passages = self.evidence(book, character, backstory)
-        scores = [self.judge.probability(book, character, backstory, shown) for shown in (passages, [])]
         if self.calibration is None:
             raise RuntimeError("call calibrate() first: raw LLM scores sit far below 0.5")
-        p = self.calibration.predict_proba(log_odds([scores]))[0, 1]
-        return Result(split_claims(backstory), passages, *scores, float(p))
+        passages = self.evidence(book, character, backstory)
+        raw = self.judge.probability(book, character, backstory, passages)
+        p = self.calibration.predict_proba(log_odds([[raw]]))[0, 1]
+        return Result(split_claims(backstory), passages, raw, float(p))

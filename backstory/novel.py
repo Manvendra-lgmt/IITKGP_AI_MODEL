@@ -15,6 +15,15 @@ ALIASES = {
     "Miss Pett": ["miss pett", "housekeeper"],
     "Christopher Pett": ["christopher pett", "nephew"],
     "Avice": ["avice", "miss harborough"],
+    # The Mystery of the Barranca (benchmark/)
+    "Robert Seyd": ["seyd"],
+    "Billy Thornton": ["billy", "thornton"],
+    "Sebastien Rocha": ["sebastien"],
+    "Francesca García": ["francesca"],
+    "Don Luis": ["don luis", "general"],
+    "Caliban": ["caliban", "hunchback"],
+    "Peters": ["peters", "agent"],
+    "Carmelita": ["carmelita"],
 }
 CHAPTER = re.compile(r"^\s*chapter\s+([ivxlc]+|\d+)\.", re.I | re.M)
 SENTENCE = re.compile(r"(?<=[.!?])[”\"’)]*\s+(?=[“\"‘A-Z])")

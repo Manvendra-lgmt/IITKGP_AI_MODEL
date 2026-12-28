@@ -1,0 +1,562 @@
+[
+ {
+  "pair": 1,
+  "label": "consistent",
+  "character": "Robert Seyd",
+  "backstory": "He learned mining at California University, and long afterwards he could still sketch the campus from memory.",
+  "quote": "a graduate in mining of California University"
+ },
+ {
+  "pair": 1,
+  "label": "contradict",
+  "character": "Robert Seyd",
+  "backstory": "He learned mining at a school of mines in Colorado, and long afterwards he could still sketch the campus from memory.",
+  "quote": "a graduate in mining of California University"
+ },
+ {
+  "pair": 2,
+  "label": "consistent",
+  "character": "Robert Seyd",
+  "backstory": "He met his first wife in New Mexico, and for years he disliked hearing the place mentioned.",
+  "quote": "It happened in New Mexico three years ago"
+ },
+ {
+  "pair": 2,
+  "label": "contradict",
+  "character": "Robert Seyd",
+  "backstory": "He met his first wife on a voyage home from Peru, and for years he disliked hearing the place mentioned.",
+  "quote": "It happened in New Mexico three years ago"
+ },
+ {
+  "pair": 3,
+  "label": "consistent",
+  "character": "Robert Seyd",
+  "backstory": "His first father-in-law was a mine foreman, a silent man who carved wooden pipes.",
+  "quote": "She was the daughter of a mine foreman"
+ },
+ {
+  "pair": 3,
+  "label": "contradict",
+  "character": "Robert Seyd",
+  "backstory": "His first father-in-law was a country doctor, a silent man who carved wooden pipes.",
+  "quote": "She was the daughter of a mine foreman"
+ },
+ {
+  "pair": 4,
+  "label": "consistent",
+  "character": "Robert Seyd",
+  "backstory": "The bullet that hit him in the ambush below the Barranca wall struck his left shoulder, and in wet weather the scar ached.",
+  "quote": "he felt his left shoulder clutched"
+ },
+ {
+  "pair": 4,
+  "label": "contradict",
+  "character": "Robert Seyd",
+  "backstory": "The bullet that hit him in the ambush below the Barranca wall struck his right knee, and in wet weather the scar ached.",
+  "quote": "he felt his left shoulder clutched"
+ },
+ {
+  "pair": 5,
+  "label": "consistent",
+  "character": "Robert Seyd",
+  "backstory": "He once sprang on to the railway track in front of an engine to save a dog, and disliked being praised for it.",
+  "quote": "To risk your life for a dog"
+ },
+ {
+  "pair": 5,
+  "label": "contradict",
+  "character": "Robert Seyd",
+  "backstory": "He once sprang on to the railway track in front of an engine to save a lost child, and disliked being praised for it.",
+  "quote": "To risk your life for a dog"
+ },
+ {
+  "pair": 6,
+  "label": "consistent",
+  "character": "Robert Seyd",
+  "backstory": "When he found the copper at Santa Gertrudis, he wrote the date inside his hat.",
+  "quote": "in the shape of a rich copper mine"
+ },
+ {
+  "pair": 6,
+  "label": "contradict",
+  "character": "Robert Seyd",
+  "backstory": "When he found the silver at Santa Gertrudis, he wrote the date inside his hat.",
+  "quote": "in the shape of a rich copper mine"
+ },
+ {
+  "pair": 7,
+  "label": "consistent",
+  "character": "Robert Seyd",
+  "backstory": "Before Santa Gertrudis he had spent years prospecting in Mexico and Arizona, and he kept a pebble from every camp.",
+  "quote": "years of prospecting in Mexico and Arizona"
+ },
+ {
+  "pair": 7,
+  "label": "contradict",
+  "character": "Robert Seyd",
+  "backstory": "Before Santa Gertrudis he had spent years prospecting in Alaska and the Yukon, never once going south, and he kept a pebble from every camp.",
+  "quote": "years of prospecting in Mexico and Arizona"
+ },
+ {
+  "pair": 8,
+  "label": "consistent",
+  "character": "Robert Seyd",
+  "backstory": "When Don Luis offered to return the money he had paid for his claim, he politely turned it down, and lay awake that night.",
+  "quote": "I shall have to refuse"
+ },
+ {
+  "pair": 8,
+  "label": "contradict",
+  "character": "Robert Seyd",
+  "backstory": "When Don Luis offered to return the money he had paid for his claim, he took it and gave up the claim, and lay awake that night.",
+  "quote": "I shall have to refuse"
+ },
+ {
+  "pair": 9,
+  "label": "consistent",
+  "character": "Billy Thornton",
+  "backstory": "As a schoolboy he was teased for his fiery red hair, and he learned to laugh first.",
+  "quote": "fiery shock of red hair"
+ },
+ {
+  "pair": 9,
+  "label": "contradict",
+  "character": "Billy Thornton",
+  "backstory": "As a schoolboy he was teased for his jet-black hair, and he learned to laugh first.",
+  "quote": "fiery shock of red hair"
+ },
+ {
+  "pair": 10,
+  "label": "consistent",
+  "character": "Billy Thornton",
+  "backstory": "He was several inches shorter than Seyd, and in college photographs the two always stood at opposite ends of the row.",
+  "quote": "Shorter than Seyd by nearly half a foot"
+ },
+ {
+  "pair": 10,
+  "label": "contradict",
+  "character": "Billy Thornton",
+  "backstory": "He was a full head taller than Seyd, and in college photographs the two always stood at opposite ends of the row.",
+  "quote": "Shorter than Seyd by nearly half a foot"
+ },
+ {
+  "pair": 11,
+  "label": "consistent",
+  "character": "Billy Thornton",
+  "backstory": "In his first weeks at the mine he could not speak Spanish, and he kept a phrase book under his pillow.",
+  "quote": "And you unable to speak a word of Spanish"
+ },
+ {
+  "pair": 11,
+  "label": "contradict",
+  "character": "Billy Thornton",
+  "backstory": "In his first weeks at the mine he was already fluent in Spanish and did all the talking with the peons, and he kept a phrase book under his pillow.",
+  "quote": "And you unable to speak a word of Spanish"
+ },
+ {
+  "pair": 12,
+  "label": "consistent",
+  "character": "Billy Thornton",
+  "backstory": "He and Seyd first became friends at college, over a shared love of practical jokes.",
+  "quote": "Bosom friends at college"
+ },
+ {
+  "pair": 12,
+  "label": "contradict",
+  "character": "Billy Thornton",
+  "backstory": "He and Seyd first became friends as grown men, in a mining camp, over a shared love of practical jokes.",
+  "quote": "Bosom friends at college"
+ },
+ {
+  "pair": 13,
+  "label": "consistent",
+  "character": "Billy Thornton",
+  "backstory": "He grew up with a sister whose good looks he liked to boast about, and wrote home every Sunday.",
+  "quote": "telling her with great pride of his beautiful sister"
+ },
+ {
+  "pair": 13,
+  "label": "contradict",
+  "character": "Billy Thornton",
+  "backstory": "He grew up an only child, with neither brother nor sister, and wrote home every Sunday.",
+  "quote": "telling her with great pride of his beautiful sister"
+ },
+ {
+  "pair": 14,
+  "label": "consistent",
+  "character": "Billy Thornton",
+  "backstory": "By profession he was an assayer and metallurgist, and his notebooks were famously untidy.",
+  "quote": "assayer and metallurgist"
+ },
+ {
+  "pair": 14,
+  "label": "contradict",
+  "character": "Billy Thornton",
+  "backstory": "By profession he was a lawyer who had never studied mining, and his notebooks were famously untidy.",
+  "quote": "assayer and metallurgist"
+ },
+ {
+  "pair": 15,
+  "label": "consistent",
+  "character": "Sebastien Rocha",
+  "backstory": "As a boy he was sent to boarding-school in Manchester, and he never forgot the taste of the food.",
+  "quote": "boarding-school in the city of Manchester"
+ },
+ {
+  "pair": 15,
+  "label": "contradict",
+  "character": "Sebastien Rocha",
+  "backstory": "As a boy he was sent to boarding-school in Madrid, and he never forgot the taste of the food.",
+  "quote": "boarding-school in the city of Manchester"
+ },
+ {
+  "pair": 16,
+  "label": "consistent",
+  "character": "Sebastien Rocha",
+  "backstory": "At his boarding-school he drew a knife on boys who tormented him, and he told his mother nothing about it in his letters.",
+  "quote": "they left me alone after a couple had felt my knife"
+ },
+ {
+  "pair": 16,
+  "label": "contradict",
+  "character": "Sebastien Rocha",
+  "backstory": "At his boarding-school he was a great favourite with the other boys, and he told his mother nothing about it in his letters.",
+  "quote": "they left me alone after a couple had felt my knife"
+ },
+ {
+  "pair": 17,
+  "label": "consistent",
+  "character": "Sebastien Rocha",
+  "backstory": "He began his war on the bandits at the age of twenty-two, and slept badly for weeks before the first raid.",
+  "quote": "Though only a lad of two and twenty"
+ },
+ {
+  "pair": 17,
+  "label": "contradict",
+  "character": "Sebastien Rocha",
+  "backstory": "He began his war on the bandits when he was already past forty, and slept badly for weeks before the first raid.",
+  "quote": "Though only a lad of two and twenty"
+ },
+ {
+  "pair": 18,
+  "label": "consistent",
+  "character": "Sebastien Rocha",
+  "backstory": "He never set foot in the church on his own hacienda, though he liked the sound of its bell.",
+  "quote": "Don Sebastien never crosses its threshold"
+ },
+ {
+  "pair": 18,
+  "label": "contradict",
+  "character": "Sebastien Rocha",
+  "backstory": "He heard mass every morning in the church on his own hacienda, though he liked the sound of its bell.",
+  "quote": "Don Sebastien never crosses its threshold"
+ },
+ {
+  "pair": 19,
+  "label": "consistent",
+  "character": "Sebastien Rocha",
+  "backstory": "He hired a priest for his people at a hundred silver pesos a month, and counted out the coins himself.",
+  "quote": "one hundred silver pesos the month"
+ },
+ {
+  "pair": 19,
+  "label": "contradict",
+  "character": "Sebastien Rocha",
+  "backstory": "He hired a priest for his people for food and lodging only, refusing to pay him any money, and counted out the coins himself.",
+  "quote": "one hundred silver pesos the month"
+ },
+ {
+  "pair": 20,
+  "label": "consistent",
+  "character": "Sebastien Rocha",
+  "backstory": "His mother died abroad, in France, and he had her rosary sent to him.",
+  "quote": "his mother had died in France"
+ },
+ {
+  "pair": 20,
+  "label": "contradict",
+  "character": "Sebastien Rocha",
+  "backstory": "His mother died at home in El Quiss, in the room where he was born, and he had her rosary sent to him.",
+  "quote": "his mother had died in France"
+ },
+ {
+  "pair": 21,
+  "label": "consistent",
+  "character": "Sebastien Rocha",
+  "backstory": "When Francesca was a child the first keepsake he took from her was a fallen eyelash, which he kept folded in paper.",
+  "quote": "I gleaned a fallen eyelash from your dress"
+ },
+ {
+  "pair": 21,
+  "label": "contradict",
+  "character": "Sebastien Rocha",
+  "backstory": "When Francesca was a child the first keepsake he took from her was a scrap of ribbon, which he kept folded in paper.",
+  "quote": "I gleaned a fallen eyelash from your dress"
+ },
+ {
+  "pair": 22,
+  "label": "consistent",
+  "character": "Sebastien Rocha",
+  "backstory": "He spoke fluent English, and he preferred not to let strangers find that out.",
+  "quote": "delivered in fluent English"
+ },
+ {
+  "pair": 22,
+  "label": "contradict",
+  "character": "Sebastien Rocha",
+  "backstory": "He never managed to learn English, and he preferred not to let strangers find that out.",
+  "quote": "delivered in fluent English"
+ },
+ {
+  "pair": 23,
+  "label": "consistent",
+  "character": "Francesca García",
+  "backstory": "Her grandfather was an Irishman, and he taught her songs when she was small.",
+  "quote": "My grandfather, you know, was Irish"
+ },
+ {
+  "pair": 23,
+  "label": "contradict",
+  "character": "Francesca García",
+  "backstory": "Her grandfather was a Frenchman, and he taught her songs when she was small.",
+  "quote": "My grandfather, you know, was Irish"
+ },
+ {
+  "pair": 24,
+  "label": "consistent",
+  "character": "Francesca García",
+  "backstory": "She was fifteen when she first stood godmother, and her hands shook as she held the baby.",
+  "quote": "I was only fifteen"
+ },
+ {
+  "pair": 24,
+  "label": "contradict",
+  "character": "Francesca García",
+  "backstory": "She was twenty-one when she first stood godmother, and her hands shook as she held the baby.",
+  "quote": "I was only fifteen"
+ },
+ {
+  "pair": 25,
+  "label": "consistent",
+  "character": "Francesca García",
+  "backstory": "She and Luisa Zuluaga were at school together in Brussels, where they shared a window seat.",
+  "quote": "my schoolmate in Brussels"
+ },
+ {
+  "pair": 25,
+  "label": "contradict",
+  "character": "Francesca García",
+  "backstory": "She and Luisa Zuluaga were at school together in Mexico City, where they shared a window seat.",
+  "quote": "my schoolmate in Brussels"
+ },
+ {
+  "pair": 26,
+  "label": "consistent",
+  "character": "Francesca García",
+  "backstory": "By the time the gringos came, seven of the peons’ children had been named after her, and she sewed something for each.",
+  "quote": "no less than seven small Francescas"
+ },
+ {
+  "pair": 26,
+  "label": "contradict",
+  "character": "Francesca García",
+  "backstory": "By the time the gringos came, only two of the peons’ children had been named after her, and she sewed something for each.",
+  "quote": "no less than seven small Francescas"
+ },
+ {
+  "pair": 27,
+  "label": "consistent",
+  "character": "Francesca García",
+  "backstory": "She always thought red hair lovely, and said so to her mother’s guests.",
+  "quote": "I love red hair"
+ },
+ {
+  "pair": 27,
+  "label": "contradict",
+  "character": "Francesca García",
+  "backstory": "She always thought red hair ugly, and said so to her mother’s guests.",
+  "quote": "I love red hair"
+ },
+ {
+  "pair": 28,
+  "label": "consistent",
+  "character": "Francesca García",
+  "backstory": "The dog that travelled with her was a huge wolf hound, and it slept across her door.",
+  "quote": "a huge Siberian wolf hound"
+ },
+ {
+  "pair": 28,
+  "label": "contradict",
+  "character": "Francesca García",
+  "backstory": "The dog that travelled with her was a tiny lapdog that she carried in a basket, and it slept across her door.",
+  "quote": "a huge Siberian wolf hound"
+ },
+ {
+  "pair": 29,
+  "label": "consistent",
+  "character": "Francesca García",
+  "backstory": "When she married Sebastien, only her mother and her uncle were there, and she remembered how loud the priest’s voice seemed.",
+  "quote": "Don Luis and the señora only were present"
+ },
+ {
+  "pair": 29,
+  "label": "contradict",
+  "character": "Francesca García",
+  "backstory": "When she married Sebastien, half the state came as guests, and she remembered how loud the priest’s voice seemed.",
+  "quote": "Don Luis and the señora only were present"
+ },
+ {
+  "pair": 30,
+  "label": "consistent",
+  "character": "Francesca García",
+  "backstory": "When she went away from San Nicolás without saying when she would return, it was to her mother’s relations at Cuernavaca, and she took three books.",
+  "quote": "visit her mother’s people at Cuernavaca"
+ },
+ {
+  "pair": 30,
+  "label": "contradict",
+  "character": "Francesca García",
+  "backstory": "When she went away from San Nicolás without saying when she would return, it was to a convent in Puebla, and she took three books.",
+  "quote": "visit her mother’s people at Cuernavaca"
+ },
+ {
+  "pair": 31,
+  "label": "consistent",
+  "character": "Don Luis",
+  "backstory": "When Seyd came to Santa Gertrudis, Don Luis had been a widower for some twenty years, and he still kept his wife’s chair by the window.",
+  "quote": "he’s been a widower these twenty years"
+ },
+ {
+  "pair": 31,
+  "label": "contradict",
+  "character": "Don Luis",
+  "backstory": "When Seyd came to Santa Gertrudis, Don Luis had lost his wife only a few months before, and he still kept his wife’s chair by the window.",
+  "quote": "he’s been a widower these twenty years"
+ },
+ {
+  "pair": 32,
+  "label": "consistent",
+  "character": "Don Luis",
+  "backstory": "In his younger days he rode through a dozen campaigns, and his knees never let him forget it.",
+  "quote": "fought with or against him in a dozen campaigns"
+ },
+ {
+  "pair": 32,
+  "label": "contradict",
+  "character": "Don Luis",
+  "backstory": "In his younger days he kept out of every war and never served as a soldier, and his knees never let him forget it.",
+  "quote": "fought with or against him in a dozen campaigns"
+ },
+ {
+  "pair": 33,
+  "label": "consistent",
+  "character": "Don Luis",
+  "backstory": "He had travelled in the United States and Europe, and he brought back a barometer that never worked.",
+  "quote": "I have traveled in your country and Europe"
+ },
+ {
+  "pair": 33,
+  "label": "contradict",
+  "character": "Don Luis",
+  "backstory": "He had never been outside Mexico, though he once got as far as the port, and he brought back a barometer that never worked.",
+  "quote": "I have traveled in your country and Europe"
+ },
+ {
+  "pair": 34,
+  "label": "consistent",
+  "character": "Don Luis",
+  "backstory": "His family’s land came to them by a grant from Cortes, and as a boy he traced its edges on an old map.",
+  "quote": "original grant to our ancestor from Cortes"
+ },
+ {
+  "pair": 34,
+  "label": "contradict",
+  "character": "Don Luis",
+  "backstory": "His family’s land was bought by his own father with the profits of a silver mine, and as a boy he traced its edges on an old map.",
+  "quote": "original grant to our ancestor from Cortes"
+ },
+ {
+  "pair": 35,
+  "label": "consistent",
+  "character": "Don Luis",
+  "backstory": "When American promoters offered him a fortune to let a railway into his pine woods, he would not hear of it, and went riding to cool his temper.",
+  "quote": "But never have I listened, nor ever will"
+ },
+ {
+  "pair": 35,
+  "label": "contradict",
+  "character": "Don Luis",
+  "backstory": "When American promoters offered him a fortune to let a railway into his pine woods, he accepted and signed the papers, and went riding to cool his temper.",
+  "quote": "But never have I listened, nor ever will"
+ },
+ {
+  "pair": 36,
+  "label": "consistent",
+  "character": "Don Luis",
+  "backstory": "He sat in the Mexican Congress, and he disliked the long journeys to the capital.",
+  "quote": "member of the Mexican Congress"
+ },
+ {
+  "pair": 36,
+  "label": "contradict",
+  "character": "Don Luis",
+  "backstory": "He refused all his life to sit in the Congress, and he disliked the long journeys to the capital.",
+  "quote": "member of the Mexican Congress"
+ },
+ {
+  "pair": 37,
+  "label": "consistent",
+  "character": "Caliban",
+  "backstory": "In the days of the bandits he was one of Don Sebastien’s men, hunting them down, and he still knew every cave in the hills.",
+  "quote": "he counted that hunchback one of his best men"
+ },
+ {
+  "pair": 37,
+  "label": "contradict",
+  "character": "Caliban",
+  "backstory": "In the days of the bandits he rode with the bandits against Don Sebastien, and he still knew every cave in the hills.",
+  "quote": "he counted that hunchback one of his best men"
+ },
+ {
+  "pair": 38,
+  "label": "consistent",
+  "character": "Caliban",
+  "backstory": "When he shot at Seyd on the trail he was only about twenty yards away, and he told the story often afterwards.",
+  "quote": "my bullet fired at twenty yards"
+ },
+ {
+  "pair": 38,
+  "label": "contradict",
+  "character": "Caliban",
+  "backstory": "When he shot at Seyd on the trail he was half a mile off, on the far side of the river, and he told the story often afterwards.",
+  "quote": "my bullet fired at twenty yards"
+ },
+ {
+  "pair": 39,
+  "label": "consistent",
+  "character": "Peters",
+  "backstory": "The mozo who worked for him at the station had been with him for six years, and still stacked the crates wrongly.",
+  "quote": "He’s been with me six years"
+ },
+ {
+  "pair": 39,
+  "label": "contradict",
+  "character": "Peters",
+  "backstory": "The mozo who worked for him at the station had been with him for barely a month, and still stacked the crates wrongly.",
+  "quote": "He’s been with me six years"
+ },
+ {
+  "pair": 40,
+  "label": "consistent",
+  "character": "Carmelita",
+  "backstory": "Her father made ropes out of hair, and as a child she fell asleep to the sound of his work.",
+  "quote": "Candelario, the maker of hair ropes"
+ },
+ {
+  "pair": 40,
+  "label": "contradict",
+  "character": "Carmelita",
+  "backstory": "Her father was a blacksmith, and as a child she fell asleep to the sound of his work.",
+  "quote": "Candelario, the maker of hair ropes"
+ }
+]

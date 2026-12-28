@@ -33,16 +33,20 @@ class BM25:
 
 
 class Retriever:
-    """Searches passages about one character, so evidence is about the right person."""
+    """Searches in and around passages that name the character.
 
-    def __init__(self, passages, embedder, vectors=None):
-        self.passages, self.embedder = passages, embedder
+    Novels often name someone once and then say "he" for a page, so passages up to `near` steps from a
+    mention count too."""
+
+    def __init__(self, passages, embedder, vectors=None, near=5):
+        self.passages, self.embedder, self.near = passages, embedder, near
         self.bm25 = BM25([p.text for p in passages])
         self.vectors = embedder([p.text for p in passages]) if vectors is None else vectors
         self.lower = [p.text.lower() for p in passages]
 
     def mentions(self, names):
-        return np.array([any(n in t for n in names) for t in self.lower])
+        named = np.array([any(n in t for n in names) for t in self.lower])
+        return np.convolve(named, np.ones(2 * self.near + 1), "full")[self.near:self.near + len(named)] > 0
 
     def search(self, claim, names, k=8):
         """Return [(passage index, cosine similarity)], best first."""

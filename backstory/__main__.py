@@ -11,6 +11,7 @@ from .judge import Judge
 from .pipeline import Checker
 
 TRAIN, SCORES = Path("data/train.csv"), Path("results/scores_train.csv")
+DEVELOPMENT = Path("results/scores_development.csv")  # the novel the settings were chosen on
 VIEWS = ["llm_with_novel", "llm_without_novel"]
 
 
@@ -21,11 +22,16 @@ def labelled():
     return pd.read_csv(TRAIN).merge(pd.read_csv(SCORES), on="id", validate="one_to_one")
 
 
+def calibration_rows():
+    """Every labelled score the cut-off is learned from: hackathon rows plus the development novel."""
+    saved = pd.concat([pd.read_csv(SCORES), pd.read_csv(DEVELOPMENT)])
+    return saved[VIEWS[0]].to_numpy(), saved.contradicts.to_numpy()
+
+
 def calibrated_checker():
     """A checker whose cut-off comes from the saved scores; no hackathon data needed."""
     checker = Checker(judge=Judge(cache="cache/llm.json"))
-    saved = pd.read_csv(SCORES)
-    checker.calibrate(saved[VIEWS].to_numpy(), saved.contradicts)
+    checker.calibrate(*calibration_rows())
     return checker
 
 
@@ -49,7 +55,7 @@ def run_evaluate(_):
     report = evaluate(rows.contradicts, rows.char, rows.content, rows[VIEWS].to_numpy(), nli)
     Path("results/metrics.json").write_text(json.dumps(report, indent=2) + "\n")
     low, high = report["zero_shot_auc_95ci"]
-    text = (f"{table(report)}\n\nUntrained LLM score (sum of both views): AUC {report['zero_shot_auc']:.2f} "
+    text = (f"{table(report)}\n\nUntrained LLM score: AUC {report['zero_shot_auc']:.2f} "
             f"(95% CI {low:.2f}–{high:.2f}), permutation p = {report['zero_shot_p']:.3f}.\n")
     Path("results/metrics.md").write_text(text)
     print(text)
@@ -78,8 +84,8 @@ def describe(checker, book, character, backstory):
     lines += [f"{n}. {c}" for n, c in enumerate(r.claims, 1)]
     lines += ["", f"**Step 2. Retrieve passages about {character}**", ""]
     lines += [f"- **[{n}]** chapter {p.chapter}: {p.text}" for n, p in enumerate(r.evidence, 1)]
-    lines += ["", "**Step 3. The LLM judges the backstory, with and without those passages**", "",
-              f"Raw P(contradicts): {r.with_novel:.3f} with, {r.without_novel:.3f} without. "
+    lines += ["", "**Step 3. The LLM judges the backstory against those passages**", "",
+              f"Raw P(contradicts): {r.raw:.3g}. "
               f"Calibrated: **{r.probability:.3f}** (0.5 or more means contradicts)", "",
               f"**Verdict: {'CONTRADICTS' if r.contradicts else 'CONSISTENT'}**", "",
               "**Step 4. The LLM's stated reason** (written after the verdict; may itself be wrong)", "",

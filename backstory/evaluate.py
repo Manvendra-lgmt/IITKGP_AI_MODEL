@@ -69,15 +69,14 @@ def evaluate(y, characters, texts, llm, nli=None):
             "Backstory wording only, no LLM, no novel": (text_only(), texts)}
     if nli is not None:
         runs["Retrieval + contradiction model (first attempt)"] = (classifier(), np.asarray(nli, float))
-    runs["LLM, retrieved passages only"] = (classifier(), x[:, [0]])
-    runs["LLM, no passages only"] = (classifier(), x[:, [1]])
-    runs["**LLM, both views (this project)**"] = (classifier(), x)
+    runs["LLM, no passages"] = (classifier(), x[:, [1]])
+    runs["**LLM, retrieved passages (this project)**"] = (classifier(), x[:, [0]])
     report = {"rows": len(y), "contradict_rows": int(y.sum()), "models": {
         name: metrics(y, out_of_fold(model, data, y)) for name, (model, data) in runs.items()}}
-    unseen = cross_val_predict(classifier(), x, y, groups=characters, cv=LeaveOneGroupOut(),
+    unseen = cross_val_predict(classifier(), x[:, [0]], y, groups=characters, cv=LeaveOneGroupOut(),
                                method="predict_proba")[:, 1]
     report["models"]["Same, tested on characters unseen in calibration"] = metrics(y, unseen[:, None])
-    report["zero_shot_auc"], report["zero_shot_auc_95ci"], report["zero_shot_p"] = zero_shot(y, x.sum(1))
+    report["zero_shot_auc"], report["zero_shot_auc_95ci"], report["zero_shot_p"] = zero_shot(y, x[:, 0])
     return report
 
 

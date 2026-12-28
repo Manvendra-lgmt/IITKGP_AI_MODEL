@@ -1,17 +1,17 @@
-"""Fetch the two pretrained models (5.1 GB) from their publishers.  python -m backstory.download"""
+"""Fetch the two pretrained models (7.2 GB) from their publishers.  python -m backstory.download"""
 import hashlib
 import json
 import tarfile
 import urllib.request
 
-from .models import MODELS
+from .models import LLM_FILE, MODELS
 
 EMBEDDER = ("https://chroma-onnx-models.s3.amazonaws.com/all-MiniLM-L6-v2/onnx.tar.gz",
             "913d7300ceae3b2dbc2c50d1de4baacab4be7b9380491c27fab7418616a16ec3")
-# Docker's official copy of Qwen3-8B (Apache 2.0), tag 8B-Q4_K_M. Pulling is free and anonymous.
-LLM_SHA256 = "b505f0cf69207567fdc6acec5a6d36303673a7da8cddf030f041677c85681729"
-LLM_URL = "https://registry-1.docker.io/v2/ai/qwen3/blobs/sha256:" + LLM_SHA256
-TOKEN_URL = "https://auth.docker.io/token?service=registry.docker.io&scope=repository:ai/qwen3:pull"
+# Docker's official copy of Gemma 4 12B (Apache 2.0), tag 12b-q4_K_M. Pulling is free and anonymous.
+LLM_SHA256 = "0a270ec9fe6b34f4a0d33992b6135117b484ebc4766ab76b51d4ae8c457e4c42"
+LLM_URL = "https://registry-1.docker.io/v2/ai/gemma4/blobs/sha256:" + LLM_SHA256
+TOKEN_URL = "https://auth.docker.io/token?service=registry.docker.io&scope=repository:ai/gemma4:pull"
 
 
 def fetch(url, path, sha256, headers=None):
@@ -37,7 +37,7 @@ def main():
             t.extractall(MODELS / "emb", filter="data")
     with urllib.request.urlopen(TOKEN_URL) as r:
         token = json.load(r)["token"]
-    fetch(LLM_URL, MODELS / "llm" / "qwen3-8b-q4_k_m.gguf", LLM_SHA256,
+    fetch(LLM_URL, MODELS / "llm" / LLM_FILE, LLM_SHA256,
           {"Authorization": f"Bearer {token}"})
     print("models ready in", MODELS)
 

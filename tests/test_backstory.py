@@ -68,8 +68,14 @@ def test_bm25_prefers_the_matching_text():
 def test_retrieval_stays_on_the_character():
     ps = [Passage(1, 0, t) for t in ("Faria hid treasure maps.", "x", "Noirtier hid treasure maps.", "y",
                                      "Faria slept.")]
-    hits = [i for i, _ in Retriever(ps, fake_embedder).search("hid treasure maps", ["faria"], 5)]
+    hits = [i for i, _ in Retriever(ps, fake_embedder, near=0).search("hid treasure maps", ["faria"], 5)]
     assert hits[0] == 0 and set(hits) == {0, 4}
+
+
+def test_retrieval_reaches_passages_that_only_say_he():
+    ps = [Passage(1, 0, t) for t in ("Faria woke.", "x", "He was jailed in 1811.", "y", "He was jailed.")]
+    hits = {i for i, _ in Retriever(ps, fake_embedder, near=2).search("jailed in 1811", ["faria"], 5)}
+    assert hits == {0, 2}
 
 
 def test_retrieval_falls_back_when_character_is_absent():
@@ -111,7 +117,7 @@ def test_whole_pipeline_flags_the_wrong_year(novel, tmp_path):
     checker = Checker(novel.parent, fake_embedder, FakeJudge(), cache=tmp_path / "cache")
     with pytest.raises(RuntimeError):
         checker.check("Book", "Faria", "He was arrested in 1815.")
-    checker.calibrate([[0.2, 0.2], [0.3, 0.2], [0.01, 0.01], [0.02, 0.01]] * 5, [1, 1, 0, 0] * 5)
+    checker.calibrate([0.2, 0.3, 0.01, 0.02] * 5, [1, 1, 0, 0] * 5)
     bad = checker.check("Book", "Faria", "He was arrested in 1815.")
     good = checker.check("Book", "Faria", "He was arrested in 1811.")
     assert bad.contradicts and not good.contradicts

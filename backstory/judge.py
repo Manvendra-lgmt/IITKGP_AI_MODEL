@@ -1,11 +1,11 @@
-"""A local open LLM (Qwen3-8B, 4-bit) reads the evidence and judges the backstory."""
+"""A local open LLM (Gemma 4 12B, 4-bit) reads the evidence and judges the backstory."""
 import hashlib
 import json
 from pathlib import Path
 
 import numpy as np
 
-from .models import MODELS
+from .models import LLM_FILE, MODELS
 
 RULES = """You check whether an invented backstory for a character can be true in the world of a novel.
 The backstory is new, so most of its details will not appear in the novel. That is normal and is not a contradiction.
@@ -16,17 +16,20 @@ It CONTRADICTS the novel only if some detail cannot be true together with what t
 - a cause or outcome of an event that differs from the one the novel gives."""
 
 
+ASK = "<turn|>\n<|turn>model\n<|channel>thought\n<channel|>"
+
+
 def prompt(book, character, backstory, passages):
-    """ChatML for Qwen3, with its thinking step switched off."""
+    """Gemma 4's chat format. `ASK` ends the turn with its thinking step switched off."""
     evidence = "\n\n".join(f"[{n}] (chapter {p.chapter}) {p.text}" for n, p in enumerate(passages, 1))
     evidence = f"Passages from the novel, in story order:\n\n{evidence}\n\n" if passages else ""
-    return (f"<|im_start|>system\n{RULES}<|im_end|>\n<|im_start|>user\nNovel: {book}\nCharacter: {character}\n\n"
+    return (f"<bos><|turn>system\n{RULES}<turn|>\n<|turn>user\nNovel: {book}\nCharacter: {character}\n\n"
             f"{evidence}Backstory to check:\n{backstory}\n\n")
 
 
 class Judge:
     def __init__(self, path=None, cache=None, threads=4):
-        self.path = Path(path or MODELS / "llm" / "qwen3-8b-q4_k_m.gguf")
+        self.path = Path(path or MODELS / "llm" / LLM_FILE)
         self.cache_path = Path(cache) if cache else None
         self.cache = {}
         if self.cache_path and self.cache_path.exists():
@@ -58,14 +61,15 @@ class Judge:
     def probability(self, *case):
         """P(the backstory contradicts the novel), read from the model's Yes/No odds."""
         return self._cached(prompt(*case) + "Does the backstory contradict the novel? Answer Yes or No."
-                            "<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n", self._yes)
+                            + ASK, self._yes)
 
     def reason(self, contradicts, *case):
         """A short written explanation of a verdict, citing passages by number."""
         def write(text):
-            out = self.llm.create_completion(text, max_tokens=160, temperature=0, stop=["<|im_end|>"])
+            ids = self.llm.tokenize(text.encode(), add_bos=False, special=True)
+            out = self.llm.create_completion(ids, max_tokens=160, temperature=0, stop=["<turn|>"])
             return out["choices"][0]["text"].strip()
         verdict = "contradicts" if contradicts else "is consistent with"
         return self._cached(prompt(*case) + f"The backstory {verdict} the novel. In at most three sentences, say "
                             "why, citing passage numbers. Use only the passages; if they do not settle a point, "
-                            "say so.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n", write)
+                            "say so." + ASK, write)

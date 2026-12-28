@@ -4,6 +4,9 @@ Given a whole novel and a newly invented backstory for one of its characters, de
 **contradicts** the novel, and show the passages behind the decision. Built for the Kharagpur Data Science
 Hackathon 2026 (KDSH, IIT Kharagpur). Everything runs on a laptop-class CPU. No API key is needed.
 
+> **Upgrade in progress.** The code now uses Gemma 4 12B and a wider search. The figures below are still the old
+> Qwen3-8B checker's. The new checker's final test is [planned here](benchmark/README.md) and has not been run yet.
+
 **[See four worked examples](docs/example_run.md)**: two it gets right and two it gets wrong.
 
 ## How it works
